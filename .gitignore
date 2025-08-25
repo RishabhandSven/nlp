@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual env
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Environment / secrets
+.env
+.env.* 
+*.pem
+*.key
+
+# Audio / models / large files
+models/
+*.wav
+*.mp3
+*.flac
+
+# mac/windows files
+.DS_Store
+Thumbs.db
